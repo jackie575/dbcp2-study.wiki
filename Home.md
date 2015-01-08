@@ -2200,3 +2200,19 @@
         `}`
     `}`
 `}`
+
+> 	/** 订单操作人员类型常量 */
+> 	public static class OPERATOR_TYPE {
+> 		/** 普通用户 */
+> 		public static int NORMAL_USER = 1;
+> 		/** 商家 */
+> 		public static int E_PLATFORM = 2;
+> 		/** 客服人员 */
+> 		public static int CS = 3;
+> 		/** BD */
+> 		public static int BD = 4;
+> 		/** 系统  */
+> 		public static int SYSTEM = 5;
+> 		/** 开放平台 */
+> 		public static int OPEN_PLATFORM = 6;
+> 	}
